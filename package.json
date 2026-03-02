@@ -200,7 +200,7 @@
     "bisheng-plugin-toc": "^0.4.4",
     "bundlesize": "^0.18.0",
     "chalk": "^4.0.0",
-    "cheerio": "1.0.0-rc.12",
+    "cheerio": "1.2.0",
     "concurrently": "^7.0.0",
     "cross-env": "^7.0.0",
     "css-minimizer-webpack-plugin": "^1.3.0",
